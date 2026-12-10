@@ -1,0 +1,27 @@
+# Ember BigCommerce Theme Documentation
+
+> Ember is a premium BigCommerce Stencil theme by PapaThemes with three variations: Home, Fashion and Food.
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/ember-bigcommerce-theme/
+
+## Documentation
+
+- [Ember BigCommerce Theme User Guide](https://tvlgiao.github.io/bc-ember-docs/index.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Release Notes](https://tvlgiao.github.io/bc-ember-docs/changelog.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Settings Reference](https://tvlgiao.github.io/bc-ember-docs/settings-reference.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Support](https://tvlgiao.github.io/bc-ember-docs/support.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Troubleshooting](https://tvlgiao.github.io/bc-ember-docs/troubleshooting.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Backorders](https://tvlgiao.github.io/bc-ember-docs/usage/backorders.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Choosing a variation](https://tvlgiao.github.io/bc-ember-docs/usage/choose-variation.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Featured Promotions](https://tvlgiao.github.io/bc-ember-docs/usage/featured-promotions.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Installing](https://tvlgiao.github.io/bc-ember-docs/usage/install.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [The Lookbook](https://tvlgiao.github.io/bc-ember-docs/usage/lookbook.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Page Builder](https://tvlgiao.github.io/bc-ember-docs/usage/page-builder.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [The other page templates](https://tvlgiao.github.io/bc-ember-docs/usage/page-templates.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [Size Guide](https://tvlgiao.github.io/bc-ember-docs/usage/size-guide.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+- [The Theme Editor, section by section](https://tvlgiao.github.io/bc-ember-docs/usage/theme-editor.html): Merchant guide for the Ember BigCommerce theme by PapaThemes — install it, pick a variation, configure the Theme Editor, and set up the Lookbook and Page Builder hero.
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
